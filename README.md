@@ -39,6 +39,7 @@ Broadcasts stay inside a VLAN. R1 has a subinterface in each VLAN, so it hears e
 ![show ip dhcp binding](screenshots/03-show-ip-dhcp-binding.png)
 
 **PC0 received its address, mask, and gateway:**
+
 ![PC0 ipconfig](screenshots/04-pc0-ipconfig-dhcp.png)
 
 **Inter-VLAN connectivity still works (TTL=127 means one router hop):**
