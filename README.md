@@ -33,9 +33,11 @@ Broadcasts stay inside a VLAN. R1 has a subinterface in each VLAN, so it hears e
 
 ## Verification
 **Pools:**
+
 ![show ip dhcp pool](screenshots/02-show-ip-dhcp-pool.png)
 
 **Leases (one per VLAN, starting at .11 because of the exclusions):**
+
 ![show ip dhcp binding](screenshots/03-show-ip-dhcp-binding.png)
 
 **PC0 received its address, mask, and gateway:**
@@ -43,9 +45,11 @@ Broadcasts stay inside a VLAN. R1 has a subinterface in each VLAN, so it hears e
 ![PC0 ipconfig](screenshots/04-pc0-ipconfig-dhcp.png)
 
 **Inter-VLAN connectivity still works (TTL=127 means one router hop):**
+
 ![ping](screenshots/05-ping-pc0-to-pc2.png)
 
 ## Troubleshooting: DHCP failing with a correct-looking config
+
 While running failure tests, PC2 (Guest VLAN) could not get an address and kept reporting "DHCP request failed."
 
 ![DHCP failed](screenshots/06-broken-no-addresses.png)
